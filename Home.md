@@ -23,6 +23,10 @@ Teine sektor (number 15 must) = FACTOR * 3 to FACTOR * 5. Ja edasi jätkub see n
 [ActivityMain.xml](https://pastebin.com/1umJiKjr)
 
 
+### Prototüüp
+[Proto](https://app.moqups.com/patrick.b.d.rahuba@gmail.com/dpmwJfFc39/view/page/aa9df7b72)
+
+
 ### Pildid
 
 Ratas
