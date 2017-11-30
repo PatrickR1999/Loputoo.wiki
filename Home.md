@@ -25,8 +25,6 @@ Teine sektor (number 15 must) = FACTOR * 3 to FACTOR * 5. Ja edasi jätkub see n
 
 ### Pildid
 
-![Ratas](https://imgur.com/a/2JGQt)
-
-![Pointer](http://www.mediafire.com/view/629yimr01x5akav/pointer_h.png)
+![Ratas](https://i.imgur.com/Z5Fgin5.png)
 
  
